@@ -23,7 +23,7 @@ export default function ContactPage() {
           <div className="grid gap-5">
             {[
               { icon: Phone, label: "Phone", value: c.phone, href: `tel:${tel}`, tint: "bg-[#f3b46b]" },
-              { icon: Mail, label: "Email", value: c.email, href: `mailto:${c.email}`, tint: "bg-[#9ccbb5]" },
+              { icon: Mail, label: "Email", value: c.email, href: `mailto:${c.email}`, tint: "bg-[#b3c091]" },
               { icon: MapPin, label: "Address", value: c.address, href: `https://www.google.com/maps?q=${encodeURIComponent(c.mapQuery)}`, tint: "bg-[#efb8ad]" },
             ].map((item) => (
               <a key={item.label} href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" data-reveal className="ink-card flex min-w-0 items-center gap-5 rounded-3xl bg-[#fffdf8] p-6">
@@ -43,7 +43,7 @@ export default function ContactPage() {
               <SecondaryButton href={links.bookTour}>Join our waitlist</SecondaryButton>
             </div>
           </div>
-          <div data-reveal className="ink-card relative min-h-[380px] overflow-hidden rounded-[2rem] bg-[#dbe9de]">
+          <div data-reveal className="ink-card relative min-h-[380px] overflow-hidden rounded-[2rem] bg-[#e2e7cf]">
             <iframe
               src={map}
               title="Map showing Edu-Play Early Learning Centre, 47 Railway St N, Altona"

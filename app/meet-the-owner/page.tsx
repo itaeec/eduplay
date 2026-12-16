@@ -38,8 +38,8 @@ export default function OwnerPage() {
         <ol className="relative mx-auto mt-14 max-w-3xl border-l-2 border-dashed border-[#1b1714]/30 pl-8 sm:pl-12">
           {owner.timeline.map((t, i) => (
             <li key={t.years} data-reveal className="relative mb-10 last:mb-0">
-              <span className={`absolute -left-[2.85rem] top-1 flex size-7 items-center justify-center rounded-full border border-[#1b1714]/20 sm:-left-[3.85rem] ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
-              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#3f6f5c]">{t.years}</span>
+              <span className={`absolute -left-[2.85rem] top-1 flex size-7 items-center justify-center rounded-full border border-[#1b1714]/20 sm:-left-[3.85rem] ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
+              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#5d6b3a]">{t.years}</span>
               <h3 className={`${display} mt-1 text-2xl sm:text-3xl`}>{t.title}</h3>
               <p className="mt-3 leading-relaxed opacity-85">{t.body}</p>
             </li>

@@ -16,7 +16,7 @@ export interface FacebookPost {
 }
 
 const display = "font-[family-name:var(--font-display)]";
-const tints = ["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"];
+const tints = ["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"];
 
 type State = { status: "loading" } | { status: "ready"; posts: FacebookPost[] } | { status: "empty" };
 
@@ -98,7 +98,7 @@ export function FacebookFeed({ limit = 6 }: { limit?: number }) {
             </div>
           )}
           <div className="flex flex-1 flex-col gap-3 p-5">
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#3f6f5c]">{formatDate(post.created)}</span>
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#5d6b3a]">{formatDate(post.created)}</span>
             {post.message && <p className="line-clamp-5 whitespace-pre-line leading-relaxed opacity-85">{post.message}</p>}
             <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold">
               View on Facebook <ExternalLink className="size-3.5" />

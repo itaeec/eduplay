@@ -19,7 +19,7 @@ export default function FaqsPage() {
           {faqGroups.map((g, i) => (
             <div key={g.title} className="grid gap-5">
               <h2 data-reveal className={`${display} text-3xl`}>
-                <span className={`mr-3 inline-block size-3 rounded-full border border-[#1b1714]/20 ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
+                <span className={`mr-3 inline-block size-3 rounded-full border border-[#1b1714]/20 ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
                 {g.title}
               </h2>
               <Accordion data-reveal className="ink-card rounded-3xl bg-[#fffdf8] px-6 py-2 sm:px-8">
@@ -31,7 +31,7 @@ export default function FaqsPage() {
                       {"link" in f && f.link && (
                         <>
                           {" "}
-                          <a href={f.link.href} target="_blank" rel="noreferrer" className="font-bold text-[#3f6f5c] underline underline-offset-4">
+                          <a href={f.link.href} target="_blank" rel="noreferrer" className="font-bold text-[#5d6b3a] underline underline-offset-4">
                             {f.link.label}
                           </a>
                         </>

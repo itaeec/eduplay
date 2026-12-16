@@ -1,14 +1,33 @@
 import Image from "next/image";
-import { ArrowRight, HeartHandshake, House, MapPin, Quote, Sprout } from "lucide-react";
+import { ArrowRight, CalendarDays, HandHeart, HeartHandshake, House, Leaf, MapPin, Quote, Sprout, Users } from "lucide-react";
 
 import { FacebookFeed } from "@/components/facebook-feed";
-import { ForegroundGrass, OutbackScene, WaveDivider } from "@/components/outback-scene";
-import { COLORS, display, FacebookIcon, IllustratedTile, InkAnimal, PrimaryButton, SecondaryButton, SectionHeading, Shell, SmartLink, Wave } from "@/components/site-chrome";
+import { GumSprig, HillsAndDots, PaintedPhoto, PaintedSun, PALETTE } from "@/components/landscape";
+import { WaveDivider } from "@/components/outback-scene";
+import { COLORS, display, FacebookIcon, hand, IllustratedTile, InkAnimal, PrimaryButton, SecondaryButton, SectionHeading, Shell, SmartLink, Wave } from "@/components/site-chrome";
 
-import { MurmurationWordmark } from "@/components/ui/murmuration-wordmark";
 import { CrowdCanvas } from "@/components/ui/skiper39";
 import { homePosts as posts } from "@/lib/posts";
-import { centreImages, differences, excursions, hero, links, lookAround, programs, rooms, testimonials } from "@/lib/site-content";
+import { centreImages, differences, excursions, hero, links, lookAround, programs, quickLinks, rooms, testimonials } from "@/lib/site-content";
+
+const quickIcons = { sprout: Sprout, users: Users, heart: HandHeart, leaf: Leaf, calendar: CalendarDays };
+
+// Slightly uneven pebble shapes for the quick-link buttons.
+const blobs = [
+  "rounded-[52%_48%_46%_54%/56%_50%_50%_44%]",
+  "rounded-[46%_54%_52%_48%/50%_56%_44%_50%]",
+  "rounded-[50%_50%_56%_44%/46%_52%_48%_54%]",
+  "rounded-[55%_45%_48%_52%/52%_46%_54%_48%]",
+  "rounded-[48%_52%_50%_50%/54%_48%_52%_46%]",
+];
+
+function HeartDoodle({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 80 80" aria-hidden="true" className={`pointer-events-none ${className}`}>
+      <path d="M40 66 C20 52 6 40 8 24 C10 12 26 8 36 20 C40 25 40 25 42 20 C50 6 70 10 72 24 C74 40 58 54 40 66 Z" fill="none" stroke="#a9884f" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
 
 const differenceIcons = [House, Sprout, HeartHandshake];
 
@@ -17,32 +36,65 @@ export default function Home() {
 
   return (
     <Shell>
-      {/* Hero: layered outback with the animal parade */}
-      <section data-parallax-scope className="relative flex min-h-[max(100svh,780px)] flex-col overflow-hidden">
-        <OutbackScene />
-        <div data-hero-copy className="relative z-10 flex flex-col items-center pt-28 text-center sm:pt-32">
-          <div data-intro className="flex flex-col items-center px-4">
-            <span className="rounded-full border border-[#3f6f5c]/20 bg-[#fffdf8]/70 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#3f6f5c] backdrop-blur">
-              {hero.eyebrow}
+      {/* Hero, after the manager's reference: painted photo, handwritten headline, animals on the hills */}
+      <section data-parallax-scope className="relative overflow-hidden" style={{ background: PALETTE.cream }}>
+        <GumSprig className="absolute -left-12 -top-10 hidden w-32 opacity-90 md:block sm:w-44 lg:-left-14 lg:w-48" />
+        <GumSprig className="absolute -left-14 top-[42%] hidden w-44 rotate-[18deg] opacity-80 lg:block" nuts={false} />
+        <PaintedSun className="absolute -right-6 top-24 z-[1] w-28 sm:right-4 sm:w-40 lg:right-8 lg:top-28 lg:w-48" />
+
+        <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 pt-32 sm:px-6 sm:pt-40 lg:grid-cols-[0.9fr_1.1fr] lg:gap-4 lg:pt-36">
+          <div data-hero-copy data-intro className="relative z-10 flex flex-col gap-6 pb-4 lg:pb-56">
+            <span className="w-fit rounded-full bg-[#fffdf8]/80 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#5d6b3a] ring-1 ring-[#5d6b3a]/20">
+              Womindjeka — welcome
             </span>
+            <h1 className={`${hand} relative w-fit text-[3.3rem] leading-[0.95] text-[#5d6b3a] sm:text-[5rem] lg:pl-6 lg:text-[5.6rem] xl:text-[6.2rem]`}>
+              <span className="block -rotate-2 whitespace-nowrap">{hero.title[0]}</span>
+              <span className="relative inline-block whitespace-nowrap pl-[0.5em]">
+                {hero.title[1]}
+                <HeartDoodle className="absolute -right-10 -top-3 w-10 sm:-right-16 sm:-top-6 sm:w-16" />
+              </span>
+              <svg viewBox="0 0 400 30" aria-hidden="true" className="absolute -bottom-4 left-[18%] w-[70%] text-[#a9884f]">
+                <path d="M4 22 C90 8 220 4 396 14" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
+              </svg>
+            </h1>
+            <p className="max-w-md text-base leading-relaxed text-[#3b2a1a]/85 sm:text-lg">{hero.intro}</p>
+            <p className="text-sm text-[#3b2a1a]/60">
+              <span className="font-bold">Womindjeka</span> means “welcome” in Boon Wurrung language
+            </p>
           </div>
-          <h1 className="sr-only">Womindjeka — welcome to {hero.eyebrow}</h1>
-          <div className="mx-auto w-full max-w-5xl">
-            <MurmurationWordmark text="Womindjeka" className="h-[26vh] min-h-[180px] sm:h-[34vh] sm:min-h-[260px]" />
+          <PaintedPhoto src={hero.photo.src} alt={hero.photo.alt} className="-mx-4 sm:-mx-6 lg:-mr-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:ml-0" />
+        </div>
+
+        {/* Hills with the walking animals and the dot-art band */}
+        <div className="relative -mt-16 h-[200px] sm:-mt-28 sm:h-[260px] lg:-mt-52 lg:h-[300px]">
+          <HillsAndDots className="absolute inset-x-0 bottom-0 h-full" />
+          <div className="absolute inset-x-0 bottom-[20%] h-[220px] sm:h-[260px]">
+            <CrowdCanvas className="h-full" animals={["emu", "echidna", "kangaroo", "wombat", "koala", "platypus"]} count={6} scale={0.62} depthRange={30} parallax={0.05} />
           </div>
-          <p data-intro className="px-4 text-sm tracking-wide text-[#3b2a1a]/75 sm:text-base">
-            <span className="font-bold">Womindjeka</span> — “welcome” in Boon Wurrung language
-          </p>
         </div>
-        <div data-speed="0.85" className="relative mt-4 min-h-[300px] flex-1">
-          <CrowdCanvas className="h-full" count={12} depthRange={150} parallax={0.18} />
-        </div>
-        <ForegroundGrass />
+
+        {/* Quick links */}
+        <nav aria-label="Quick links" className="relative mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 pb-4 pt-6 sm:grid-cols-3 sm:px-6 lg:grid-cols-5 lg:gap-6">
+          {quickLinks.map((q, i) => {
+            const Icon = quickIcons[q.icon];
+            return (
+              <SmartLink
+                key={q.label}
+                href={q.href}
+                data-reveal
+                className={`group flex aspect-[1.25] flex-col items-center justify-center gap-2 bg-[#efe3cf] px-4 text-center text-[#3f4a26] transition hover:-translate-y-1 hover:bg-[#e7d8bf] ${blobs[i % blobs.length]} ${i === 4 ? "col-span-2 mx-auto w-1/2 sm:col-span-1 sm:w-auto" : ""}`}
+              >
+                <Icon className={`size-9 transition group-hover:scale-110 ${i === 4 ? "text-[#b4663f]" : "text-[#6b7a45]"}`} strokeWidth={1.6} />
+                <span className="text-base font-semibold leading-tight sm:text-lg">{q.label}</span>
+              </SmartLink>
+            );
+          })}
+        </nav>
       </section>
 
       {/* Enrolments */}
       <section className="relative overflow-hidden" style={{ background: CREAM }}>
-        <div className="relative mx-auto flex max-w-4xl flex-col items-center px-4 py-24 text-center sm:px-6 lg:py-32">
+        <div className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-24 pt-16 text-center sm:px-6 lg:pb-32 lg:pt-20">
           <span data-reveal className="rounded-full border border-[#1b1714]/20 bg-[#f3b46b] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#1b1714]">
             Enrolling now
           </span>
@@ -67,7 +119,7 @@ export default function Home() {
       </section>
 
       {/* The Edu-Play Difference */}
-      <section className="relative overflow-hidden" style={{ background: WHITE }}>
+      <section id="difference" className="relative scroll-mt-8 overflow-hidden" style={{ background: WHITE }}>
         <div className="relative mx-auto grid max-w-6xl gap-14 px-4 pb-24 pt-12 sm:px-6 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:pb-32 lg:pt-16">
           <div className="relative">
             <div data-reveal data-lightbox={centreImages.storytime.src} data-lightbox-alt={centreImages.storytime.alt} className="ink-card relative aspect-[4/3] -rotate-2 overflow-hidden rounded-[1.5rem] bg-white">
@@ -86,7 +138,7 @@ export default function Home() {
             <ul className="flex flex-col gap-6">
               {differences.map((d, i) => {
                 const Icon = differenceIcons[i];
-                const tints = ["bg-[#f3b46b]", "bg-[#9ccbb5]", "bg-[#efb8ad]"];
+                const tints = ["bg-[#f3b46b]", "bg-[#b3c091]", "bg-[#efb8ad]"];
                 return (
                   <li key={d.title} data-reveal className="flex gap-4">
                     <span className={`flex size-12 shrink-0 items-center justify-center rounded-2xl border border-[#1b1714]/20 ${tints[i]}`}>
@@ -105,7 +157,7 @@ export default function Home() {
                 <SmartLink
                   key={p.label}
                   href={p.href}
-                  className="rounded-full border border-[#1b1714]/20 bg-[#fffdf8] px-4 py-1.5 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-[#9ccbb5]"
+                  className="rounded-full border border-[#1b1714]/20 bg-[#fffdf8] px-4 py-1.5 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-[#b3c091]"
                 >
                   {p.label}
                 </SmartLink>
@@ -142,7 +194,7 @@ export default function Home() {
                       <InkAnimal kind="kangaroo" flip={!joey} className="w-full" />
                     </div>
                   </div>
-                  <div className={`relative flex flex-col gap-4 p-7 ${joey ? "bg-[#fbe3c4]" : "bg-[#d9eadf]"}`}>
+                  <div className={`relative flex flex-col gap-4 p-7 ${joey ? "bg-[#fbe3c4]" : "bg-[#e2e7cf]"}`}>
                     <div className="relative flex flex-wrap items-end justify-between gap-3">
                       <div>
                         <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#1b1714]/70">Room {room.number}</span>
@@ -284,7 +336,7 @@ export default function Home() {
                     <IllustratedTile animal={(["bilby", "wombat", "kookaburra"] as const)[i]} className="size-full" />
                   )}
                 </div>
-                <h3 className={`${display} text-2xl leading-snug transition group-hover:text-[#3f6f5c]`}>
+                <h3 className={`${display} text-2xl leading-snug transition group-hover:text-[#5d6b3a]`}>
                   {post.title}
                 </h3>
                 <p className="line-clamp-3 text-sm leading-relaxed opacity-75">{post.excerpt}</p>

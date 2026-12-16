@@ -24,7 +24,7 @@ export default function LongDaycarePage() {
           </Prose>
           <dl className="grid h-fit gap-4 sm:grid-cols-2 lg:grid-cols-1">
             {d.facts.map((f, i) => (
-              <div key={f.label} data-reveal className={`ink-card rounded-2xl p-5 ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i]}`}>
+              <div key={f.label} data-reveal className={`ink-card rounded-2xl p-5 ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i]}`}>
                 <dt className="text-xs font-bold uppercase tracking-[0.18em] opacity-70">{f.label}</dt>
                 <dd className={`${display} mt-1 text-2xl`}>{f.value}</dd>
               </div>
@@ -46,7 +46,7 @@ export default function LongDaycarePage() {
           {programsOverview.cards
             .filter((c) => c.href !== "/programs/long-daycare")
             .map((c, i) => (
-              <Link key={c.title} href={c.href} data-reveal className={`ink-card rounded-3xl p-6 ${["bg-[#fffdf8]", "bg-[#dbe9de]", "bg-[#fffdf8]"][i]}`}>
+              <Link key={c.title} href={c.href} data-reveal className={`ink-card rounded-3xl p-6 ${["bg-[#fffdf8]", "bg-[#e2e7cf]", "bg-[#fffdf8]"][i]}`}>
                 <h3 className={`${display} text-2xl`}>{c.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed opacity-85">{c.body}</p>
               </Link>

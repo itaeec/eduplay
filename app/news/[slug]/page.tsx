@@ -36,12 +36,12 @@ async function PostBody({ params }: { params: Promise<{ slug: string }> }) {
 
   return (
     <Shell>
-      <section className="relative overflow-hidden bg-[linear-gradient(180deg,#f7eadb_0%,#fbf1e4_60%,#fbf6ec_100%)] pt-28 sm:pt-36">
+      <section className="relative overflow-hidden bg-[linear-gradient(180deg,#f7eadb_0%,#fbf1e4_60%,#f9f1e4_100%)] pt-28 sm:pt-36">
         <div className="relative mx-auto flex max-w-3xl flex-col gap-5 px-4 pb-10 sm:px-6">
-          <Link href="/news" className="inline-flex w-fit items-center gap-2 text-sm font-bold text-[#3f6f5c]">
+          <Link href="/news" className="inline-flex w-fit items-center gap-2 text-sm font-bold text-[#5d6b3a]">
             <ArrowLeft className="size-4" /> All news
           </Link>
-          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#3f6f5c]">{formatDate(post.date)}</span>
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#5d6b3a]">{formatDate(post.date)}</span>
           <h1 className={`${display} text-balance text-4xl leading-[1.05] sm:text-5xl`}>{post.title}</h1>
         </div>
         {post.image && (
@@ -62,7 +62,7 @@ async function PostBody({ params }: { params: Promise<{ slug: string }> }) {
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {more.map((p) => (
             <Link key={p.slug} href={`/news/${p.slug}`} data-reveal className="ink-card flex flex-col gap-2 rounded-2xl bg-[#fffdf8] p-5">
-              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#3f6f5c]">{formatDate(p.date)}</span>
+              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#5d6b3a]">{formatDate(p.date)}</span>
               <h3 className={`${display} text-xl leading-snug`}>{p.title}</h3>
             </Link>
           ))}

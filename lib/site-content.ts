@@ -25,11 +25,23 @@ export const nav = [
 
 export const hero = {
   eyebrow: "Edu-Play Early Learning Centre",
+  // Headline and intro follow the manager's reference design (edurefe.png).
+  title: ["Little minds,", "big discoveries."],
+  intro: "A nurturing, inclusive and calm early learning environment where every child feels safe, valued and inspired to learn.",
+  photo: { src: "/images/outside-tent-table.jpg", alt: "The outdoor art table under the white canopy at Edu-Play" },
   headline: "Now Taking ESK & Pre\u2011Prep Enrolments for 2027",
   description:
     "New, 30-place long daycare & kindergarten for children aged 22 months to 5 years, offering a calm and personalised environment that children love.",
   address: "47 Railway St Nth, Altona VIC 3018",
 };
+
+export const quickLinks = [
+  { label: "Our Philosophy", href: "/#difference", icon: "sprout" },
+  { label: "Our Programs", href: "/programs", icon: "users" },
+  { label: "Inclusion & Wellbeing", href: "/circle-of-security", icon: "heart" },
+  { label: "Enrolments", href: "/about", icon: "leaf" },
+  { label: "Book a Tour", href: links.bookTour, icon: "calendar" },
+] as const;
 
 export const differences = [
   {
@@ -113,7 +125,7 @@ export const excursions = {
   tiles: [
     { photo: "/images/78129425317.jpg", alt: "Two children carrying a bucket along Altona Beach", label: "Beach Kinder" },
     { animal: "platypus", label: "Swimming Lessons", tint: "bg-[#f3b46b]" },
-    { animal: "koala", label: "Bush Kinder", tint: "bg-[#9ccbb5]" },
+    { animal: "koala", label: "Bush Kinder", tint: "bg-[#b3c091]" },
     { animal: "echidna", label: "Community Garden", tint: "bg-[#efb8ad]" },
   ] as ExcursionTile[],
 };

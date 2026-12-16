@@ -18,7 +18,7 @@ export default function CareersPage() {
         <SectionHeading eyebrow="Join our team" title="Everything you need, in one place" />
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {c.groups.map((g, i) => (
-            <div key={g.title} data-reveal className={`ink-card flex flex-col gap-4 rounded-3xl p-6 ${["bg-[#fffdf8]", "bg-[#dbe9de]", "bg-[#fffdf8]", "bg-[#f4e4c8]", "bg-[#fffdf8]", "bg-[#dbe9de]"][i]}`}>
+            <div key={g.title} data-reveal className={`ink-card flex flex-col gap-4 rounded-3xl p-6 ${["bg-[#fffdf8]", "bg-[#e2e7cf]", "bg-[#fffdf8]", "bg-[#f4e4c8]", "bg-[#fffdf8]", "bg-[#e2e7cf]"][i]}`}>
               <h3 className={`${display} text-2xl`}>{g.title}</h3>
               <p className="text-sm leading-relaxed opacity-85">{g.body}</p>
               <ul className="mt-auto flex flex-col gap-2">
@@ -54,11 +54,11 @@ export default function CareersPage() {
             <dl className="mt-5 grid gap-3 text-sm">
               <div>
                 <dt className="font-bold">Phone</dt>
-                <dd><a href={`tel:${contact.phone.replace(/[^\d+]/g, "")}`} className="text-[#3f6f5c] underline underline-offset-4">{contact.phone}</a></dd>
+                <dd><a href={`tel:${contact.phone.replace(/[^\d+]/g, "")}`} className="text-[#5d6b3a] underline underline-offset-4">{contact.phone}</a></dd>
               </div>
               <div>
                 <dt className="font-bold">Email</dt>
-                <dd><a href={`mailto:${contact.email}`} className="break-all text-[#3f6f5c] underline underline-offset-4">{contact.email}</a></dd>
+                <dd><a href={`mailto:${contact.email}`} className="break-all text-[#5d6b3a] underline underline-offset-4">{contact.email}</a></dd>
               </div>
             </dl>
           </div>

@@ -229,7 +229,7 @@ body::after {
 .prose-ink ul { list-style: disc; }
 .prose-ink ol { list-style: decimal; }
 .prose-ink li { margin: 0.35rem 0; }
-.prose-ink a { color: #3f6f5c; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.prose-ink a { color: #5d6b3a; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .prose-ink img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border: 1px solid rgba(27,23,20,0.14); border-radius: 1.25rem; box-shadow: 0 14px 32px -18px rgba(27,23,20,0.25); }
 .prose-ink strong { font-weight: 800; }
-.prose-ink blockquote { border-left: 4px solid #9ccbb5; padding-left: 1rem; font-style: italic; opacity: 0.85; }
+.prose-ink blockquote { border-left: 4px solid #b3c091; padding-left: 1rem; font-style: italic; opacity: 0.85; }

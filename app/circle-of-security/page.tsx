@@ -23,7 +23,7 @@ export default function CircleOfSecurityPage() {
         <ol className="mt-8 grid gap-6 md:grid-cols-2">
           {c.steps.map((s, i) => (
             <li key={s.title} data-reveal className="ink-card flex gap-5 rounded-3xl bg-[#fffdf8] p-6">
-              <span className={`${display} flex size-11 shrink-0 items-center justify-center rounded-full border border-[#1b1714]/20 text-lg ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`}>{i + 1}</span>
+              <span className={`${display} flex size-11 shrink-0 items-center justify-center rounded-full border border-[#1b1714]/20 text-lg ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`}>{i + 1}</span>
               <div className="flex flex-col gap-3">
                 <h4 className={`${display} text-2xl`}>{s.title}</h4>
                 <Checklist items={s.items} />

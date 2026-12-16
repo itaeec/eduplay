@@ -55,7 +55,7 @@ export default function AboutPage() {
               <p>{owner.family[0]}</p>
             </Prose>
             <div data-reveal className="flex items-center gap-5">
-              <Link href="/meet-the-owner" className="inline-flex items-center gap-2 rounded-full border border-[#1b1714]/20 bg-[#fffdf8] px-6 py-3 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-[#9ccbb5]">
+              <Link href="/meet-the-owner" className="inline-flex items-center gap-2 rounded-full border border-[#1b1714]/20 bg-[#fffdf8] px-6 py-3 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-[#b3c091]">
                 Grace’s story <ArrowRight className="size-4" />
               </Link>
               <InkAnimal kind="wombat" className="w-24 animate-bob" />

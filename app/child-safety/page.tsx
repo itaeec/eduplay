@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "Our commitment to child safety and wellbeing, and how we support Victoria's Child Safe Standards.",
 };
 
-const tints = ["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"];
+const tints = ["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"];
 
 export default function ChildSafetyPage() {
   return (
@@ -18,7 +18,7 @@ export default function ChildSafetyPage() {
 
       <Section bg={COLORS.cream} next={COLORS.white}>
         <blockquote data-reveal className="ink-card relative mx-auto max-w-4xl rounded-[2rem] bg-[#fffdf8] p-8 text-lg leading-relaxed sm:p-12 sm:text-xl">
-          <span className={`${display} absolute -top-6 left-8 text-7xl text-[#9ccbb5]`}>“</span>
+          <span className={`${display} absolute -top-6 left-8 text-7xl text-[#b3c091]`}>“</span>
           {c.statement}
         </blockquote>
       </Section>

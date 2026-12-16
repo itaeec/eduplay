@@ -23,7 +23,7 @@ export default function ProgramsPage() {
               key={card.title}
               href={card.href}
               data-reveal
-              className={`ink-card group relative flex min-h-64 flex-col justify-end overflow-hidden rounded-3xl p-6 ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i]}`}
+              className={`ink-card group relative flex min-h-64 flex-col justify-end overflow-hidden rounded-3xl p-6 ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i]}`}
             >
               <InkAnimal kind={card.animal} className="absolute right-4 top-4 w-20 transition-transform duration-500 group-hover:-translate-y-2" />
               <div className="relative mt-20">
@@ -47,7 +47,7 @@ export default function ProgramsPage() {
           {p.skills.map((s, i) => (
             <div key={s.title} data-reveal className="ink-card flex flex-col gap-4 rounded-3xl bg-[#fffdf8] p-6">
               <h3 className={`${display} text-2xl`}>
-                <span className={`mr-3 inline-block size-3 rounded-full border border-[#1b1714]/20 ${["bg-[#fbe3c4]", "bg-[#d9eadf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
+                <span className={`mr-3 inline-block size-3 rounded-full border border-[#1b1714]/20 ${["bg-[#fbe3c4]", "bg-[#e2e7cf]", "bg-[#f8dcd5]", "bg-[#d8e5ec]"][i % 4]}`} />
                 {s.title}
               </h3>
               <Checklist items={s.items} />
@@ -87,7 +87,7 @@ export default function ProgramsPage() {
         </Prose>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {p.classroom.points.map((pt, i) => (
-            <div key={pt} data-reveal className={`ink-card rounded-3xl p-6 leading-relaxed ${["bg-[#fffdf8]", "bg-[#dbe9de]", "bg-[#fffdf8]"][i]}`}>
+            <div key={pt} data-reveal className={`ink-card rounded-3xl p-6 leading-relaxed ${["bg-[#fffdf8]", "bg-[#e2e7cf]", "bg-[#fffdf8]"][i]}`}>
               {pt}
             </div>
           ))}
