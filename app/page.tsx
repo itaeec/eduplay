@@ -233,7 +233,7 @@ export default function Home() {
       <section className="relative overflow-hidden" style={{ background: SAGE }}>
         <div className="relative mx-auto max-w-6xl px-4 pb-24 pt-10 sm:px-6 lg:pb-32">
           <SectionHeading eyebrow="Community Testimonials" title="What our families say" center />
-          <div className="mt-14 grid gap-7 md:grid-cols-3">
+          <div className={`mt-14 grid gap-7 ${testimonials.length === 2 ? "mx-auto max-w-4xl md:grid-cols-2" : "md:grid-cols-3"}`}>
             {testimonials.map((t, i) => {
               const tops = ["bg-[#f3b46b]", "bg-[#efb8ad]", "bg-[#9ab9c9]"];
               return (

@@ -70,7 +70,7 @@ export default function ProgramsPage() {
             </div>
           </div>
           <div className="flex flex-col gap-6">
-            <SectionHeading eyebrow="Beach & City Farm Kinder" title={p.outdoor.title} />
+            <SectionHeading eyebrow="Beach Kinder & Community Garden" title={p.outdoor.title} />
             <Prose>
               <p>{p.outdoor.body}</p>
             </Prose>

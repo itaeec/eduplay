@@ -22,8 +22,8 @@ const columns: FooterColumn[] = [
     links: [
       { label: "Long Daycare", href: href("/programs/long-daycare") },
       { label: "Kindergarten", href: href("/programs") },
-      { label: "City Farm Kinder", href: href("/programs/city-farm-kinder") },
       { label: "Beach Kinder", href: href("/programs/beach-kinder") },
+      { label: "Swimming Lessons", href: href("/programs") },
     ],
   },
   {
@@ -49,8 +49,8 @@ const columns: FooterColumn[] = [
 // Letters: E0 D1 U2 P3 L4 A5 Y6
 const crew: CrewMember[] = [
   { kind: "kid", letter: 1, seat: "top", offset: -0.02, name: "Mia", says: "Womindjeka! Welcome!" },
-  { kind: "bird", letter: 3, seat: "top", offset: 0.05, name: "Kooka", says: "See you at City Farm!" },
-  { kind: "mushroom", letter: 4, seat: "front", offset: 0.38, scale: 0.95, name: "Sprout", says: "Seed to feed!" },
+  { kind: "bird", letter: 3, seat: "top", offset: 0.05, name: "Kooka", says: "See you at the beach!" },
+  { kind: "mushroom", letter: 4, seat: "front", offset: 0.38, scale: 0.95, name: "Sprout", says: "Community garden!" },
   { kind: "cat", letter: 6, seat: "front", offset: 0.48, flip: true, name: "Patch", says: "Come for a tour, I'll show you round." },
 ];
 

@@ -15,7 +15,7 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Edu-Play Early Learning Centre | Altona",
   description:
-    "New, 30-place long daycare & kindergarten in Altona for children 2 years and older. Now taking ESK & Pre-Prep enrolments for 2026.",
+    "New, 30-place long daycare & kindergarten in Altona for children aged 22 months to 5 years. Now taking ESK & Pre-Prep enrolments for 2027.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -85,7 +85,7 @@ export const owner = {
     {
       years: "2024 – 2030",
       title: "Future directions",
-      body: "Grace is passionate about connecting children to their community, the land and environment — the passion from which City Farm Kinder evolved. She is currently completing her certification in ESDM, a naturalistic, play-based method of early intervention, and still supports families with developmental assessments, NDIS applications and finding quality local therapists. Grace and her family have commenced design and construction of their third centre at 112 Civic Pde, Altona, catering for children from 6 weeks to 6 years.",
+      body: "Grace is passionate about connecting children to their community, the land and environment. She is currently completing her certification in ESDM, a naturalistic, play-based method of early intervention, and still supports families with developmental assessments, NDIS applications and finding quality local therapists. Grace and her family have commenced design and construction of their third centre at 112 Civic Pde, Altona, catering for children from 6 weeks to 6 years.",
     },
   ],
 };
@@ -110,7 +110,7 @@ export const programsOverview = {
   ],
   outdoor: {
     title: "Outdoor Kindergarten Program",
-    body: "Spending time outdoors offers numerous benefits for children, and Altona, with its natural beauty and outdoor spaces, provides an excellent setting for kids to explore and play. We extend our kindergarten curriculum into our City Farm & Beach Kinder programs so that children not only choose what they learn, but where and how.",
+    body: "Spending time outdoors offers numerous benefits for children, and Altona, with its natural beauty and outdoor spaces, provides an excellent setting for kids to explore and play. We extend our kindergarten curriculum into our Beach Kinder and community garden programs so that children not only choose what they learn, but where and how.",
     benefits: ["Physical health", "Mental and emotional wellbeing", "Social skills and interaction", "Cognitive development", "Connection to nature", "Healthy sleep patterns", "Risk management and resilience"],
   },
   classroom: {
@@ -123,10 +123,10 @@ export const programsOverview = {
     ],
   },
   cards: [
-    { title: "Long Daycare", body: "Long daycare specialists for children over 3 years of age. 52 weeks per year, meals provided, small centre.", href: "/programs/long-daycare", animal: "wombat" as const },
+    { title: "Long Daycare", body: "Long daycare for children aged 22 months to 5 years. 52 weeks per year, meals provided, small centre.", href: "/programs/long-daycare", animal: "wombat" as const },
     { title: "Kindergarten", body: "Funded 3 and 4 year old kindergarten integrated into our daycare program, run by qualified kindergarten teachers.", href: "/programs", animal: "kangaroo" as const },
-    { title: "City Farm Kinder", body: "Growing, propagating, cultivating & cooking — children take part in our ‘seed to feed’ program every week.", href: "/programs/city-farm-kinder", animal: "kookaburra" as const },
     { title: "Beach Kinder", body: "Hands-on, outdoor learning with our weekly beach kinder program at Altona Beach.", href: "/programs/beach-kinder", animal: "platypus" as const },
+    { title: "Swimming Lessons", body: "Swimming lessons are part of our program, helping children build water confidence and safety skills.", href: "/programs", animal: "kookaburra" as const },
   ],
   images: { farm: "/images/veggies-herbs.jpg", beach: "/images/78129425317.jpg" },
 };
@@ -134,12 +134,12 @@ export const programsOverview = {
 export const longDaycare = {
   title: "Long Daycare & Kindergarten for Preschoolers in Altona",
   paragraphs: [
-    "Welcome to Edu-Play Early Learning Centre, the newest long daycare and kindergarten in Altona dedicated to providing a nurturing and educational environment for children aged 2 and a half years and over. Our centre incorporates a funded kindergarten program, ensuring that children are well-prepared for their transition to primary school.",
+    "Welcome to Edu-Play Early Learning Centre, the newest long daycare and kindergarten in Altona dedicated to providing a nurturing and educational environment for children aged 22 months to 5 years. Our centre incorporates a funded kindergarten program, ensuring that children are well-prepared for their transition to primary school.",
     "We understand the challenges that parents face in juggling work demands and childcare responsibilities. That's why we are open 52 weeks per year, from 7am to 6pm, to provide parents with the flexibility and support they need.",
     "We believe that children thrive in a smaller, more intimate environment where they receive individualised attention and care. That's why we are committed to maintaining small class sizes and a low child-to-educator ratio. Research has shown that children in smaller kindergartens develop stronger relationships with their educators, feel more secure, and are better able to engage in learning.",
     "Unlike large kindergartens run by national corporations, Edu-Play prioritises a personalised approach. Our experienced educators get to know each child on a personal level, understanding their unique needs and interests, and providing the support and encouragement they need to succeed.",
     "We offer a range of learning opportunities, including music, art, language and outdoor play, for a well-rounded education that encompasses all areas of development. Our curriculum is based on the Early Years Learning Framework, which promotes a play-based approach tailored to each child.",
-    "Our beach kinder and city farm kinder programs give children the opportunity to learn and explore in natural outdoor settings. Through regular excursions, children engage with the environment around them, develop a sense of curiosity, and learn through hands-on experiences.",
+    "Our beach kinder and community garden programs give children the opportunity to learn and explore in natural outdoor settings. Through regular excursions, children engage with the environment around them, develop a sense of curiosity, and learn through hands-on experiences.",
   ],
   photos: [
     { src: "/images/kangaroos-reading-nook.jpg", alt: "Reading nook in the Kangaroos room" },
@@ -148,25 +148,10 @@ export const longDaycare = {
   ],
   facts: [
     { label: "Open", value: "52 weeks a year, 7am – 6pm" },
-    { label: "Ages", value: "2½ years and over" },
+    { label: "Ages", value: "22 months – 5 years" },
     { label: "Places", value: "30, with small class sizes" },
     { label: "Includes", value: "All meals, excursions & incursions" },
   ],
-};
-
-export const cityFarm = {
-  title: "City Farm Kindergarten Program",
-  intro:
-    "In 2022, our team developed City Farm Kinder as part of an ongoing project to provide more nature play in our curriculum. The project brought us closer to our community, who were involved in many aspects of the set-up and design of the children's farm, and who have enjoyed its produce over the years — giant pumpkins, tomatoes, corn, sunflower seeds, figs and much more. We aim to allow children the freedom of learning in and from this magical space.",
-  sections: [
-    { title: "The Seed to Feed cycle", body: "Our children learn about the whole process of how food gets to the table. We call this the Seed to Feed Cycle: planting seeds, harvesting, saving seeds, cooking, serving and eating, composting and worm farming — then we start the whole process again." },
-    { title: "Animal care", body: "City Farm is home to many different animals, great and small. We regularly have chickens, pigeons, goats and sheep to care for and get to know. We also look out for pollinators like butterflies and bees, and appreciate all the critters that come our way for the different things they bring to our little farm." },
-    { title: "Friedrich Fröbel's garden", body: "One of the theorists who inspires our work at City Farm is the German educator Friedrich Fröbel (1782–1852), who started the first kindergarten (“children's garden”) in 1837. Among his world-changing theories was the idea that children did not need direct instruction in morals — by learning to care for plants and animals they would naturally acquire those traits. Our little City Farm is inspired by everything from his garden designs to his respect for play." },
-    { title: "Our City Farm facilitator", body: "Have you seen the big, tall man with the beard? He carries a shovel and has a pocket full of seeds. He may look like Santa Claus, but he's much more of a garden gnome. “Sixty years ago, I was introduced to gardening by my mum, dad and next-door neighbour, Mrs Luise. I have been hooked ever since. Growing things from seeds; making compost and finding worms; weeding and pruning and watching pollinating birds and insects. It is one of the most creative things that children can discover and enjoy. It is about LIFE itself.”" },
-    { title: "Cooking fresh from the garden", body: "Edu-Play chef Lauren uses all the produce from City Farm in her regular meals and City Farm specials. Lauren is passionate about teaching children how to cook fresh, healthy meals, and together we learn all about the food cycle." },
-  ],
-  image: "/images/veggies-herbs.jpg",
-  outro: "Enrol your child in our City Farm Kindergarten Program, where they will learn responsibility, compassion, care, patience, respect and emotional resilience.",
 };
 
 export const beachKinder = {

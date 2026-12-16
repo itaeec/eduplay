@@ -25,9 +25,9 @@ export const nav = [
 
 export const hero = {
   eyebrow: "Edu-Play Early Learning Centre",
-  headline: "Now Taking ESK & Pre\u2011Prep Enrolments for 2026",
+  headline: "Now Taking ESK & Pre\u2011Prep Enrolments for 2027",
   description:
-    "New, 30-place long daycare & kindergarten exclusively for 2 years and older, offering a calm and personalised environment that children love.",
+    "New, 30-place long daycare & kindergarten for children aged 22 months to 5 years, offering a calm and personalised environment that children love.",
   address: "47 Railway St Nth, Altona VIC 3018",
 };
 
@@ -38,7 +38,7 @@ export const differences = [
   },
   {
     title: "Community Focus",
-    body: "City Farm, Beach & Bush Kinder programs are a regular part of our curriculum, so children develop a sense of autonomy and connectedness to the Altona community.",
+    body: "Beach Kinder, Bush Kinder, our community garden and swimming lessons are a regular part of our curriculum, so children develop a sense of autonomy and connectedness to the Altona community.",
   },
   {
     title: "Locally Owned",
@@ -57,7 +57,7 @@ export const rooms = [
   {
     number: 1,
     name: "Joeys",
-    ages: "1.5 – 3 years",
+    ages: "22 months – 3 years",
     cover: "/images/joeys-nature.jpg",
     coverAlt: "The Joeys room, with its nature display and easel",
     photos: [
@@ -70,7 +70,7 @@ export const rooms = [
   {
     number: 2,
     name: "Kangaroos",
-    ages: "3 – 6 years",
+    ages: "3 – 5 years",
     cover: "/images/kangaroos-rug.jpg",
     coverAlt: "The Kangaroos room with its big blue rug and hanging greenery",
     photos: [
@@ -98,8 +98,8 @@ export const lookAround = {
 export const programs = [
   { label: "Long Daycare", href: "/programs/long-daycare" },
   { label: "Kindergarten", href: "/programs" },
-  { label: "City Farm Kinder", href: "/programs/city-farm-kinder" },
   { label: "Beach Kinder", href: "/programs/beach-kinder" },
+  { label: "Swimming Lessons", href: "/programs" },
 ];
 
 export type ExcursionTile =
@@ -107,14 +107,14 @@ export type ExcursionTile =
   | { animal: AnimalKind; label: string; tint: string };
 
 export const excursions = {
-  eyebrow: "City Farm & Beach Kinder Program",
+  eyebrow: "Beach Kinder & Community Programs",
   heading: "Weekly Excursions In The Altona Community",
   photo: { src: "/images/veggies-herbs.jpg", alt: "A basket of Edu-Play grown veggies and herbs: cherry tomatoes, broad beans, chives, mint and rosemary" },
   tiles: [
     { photo: "/images/78129425317.jpg", alt: "Two children carrying a bucket along Altona Beach", label: "Beach Kinder" },
-    { animal: "kookaburra", label: "City Farm Kinder", tint: "bg-[#f3b46b]" },
+    { animal: "platypus", label: "Swimming Lessons", tint: "bg-[#f3b46b]" },
     { animal: "koala", label: "Bush Kinder", tint: "bg-[#9ccbb5]" },
-    { animal: "echidna", label: "Seed to Feed", tint: "bg-[#efb8ad]" },
+    { animal: "echidna", label: "Community Garden", tint: "bg-[#efb8ad]" },
   ] as ExcursionTile[],
 };
 
@@ -124,12 +124,6 @@ export const testimonials = [
     quote:
       "I don't need to entice my child to go to kinder any more. He looks forward to the day ahead and enters the room with a big smile and a hug for his friends.",
     author: "Michelle B.",
-  },
-  {
-    title: "We Love The Excursions",
-    quote:
-      "I love coming home from work and hearing all about the baby goat, harvesting food at City Farm, interesting finds at Altona Beach. My child loves the baby chinos and fish and chips down Pier St too.",
-    author: "Catherine L.",
   },
   {
     title: "The Educators Are Amazing",
